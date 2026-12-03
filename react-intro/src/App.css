@@ -1,0 +1,29 @@
+/* Карточка */
+.card {
+  width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+}
+
+.card h1 {
+  margin-top: 0;
+  font-size: 24px;
+  color: #222222;
+}
+
+.name {
+  font-weight: bold;
+  color: #333333;
+}
+
+.card button {
+  padding: 8px 16px;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}

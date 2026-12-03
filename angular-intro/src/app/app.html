@@ -1,0 +1,19 @@
+<main>
+  <h1>Мой предмет</h1>
+  <p class="subject">{{ subject }}</p>
+  <p>Преподаватель: {{ teacher }}</p>
+  <p>Мы изучаем веб-разработку</p>
+
+  <button (click)="toggleTopics()">
+    {{ showTopics() ? 'Скрыть темы' : 'Показать темы' }}
+  </button>
+
+  <!-- Список виден только когда showTopics() равно true -->
+  @if (showTopics()) {
+    <ul>
+      <li>Компоненты</li>
+      <li>Шаблоны</li>
+      <li>События</li>
+    </ul>
+  }
+</main>
